@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body{background:#F8F0DB;color:#081F2C;font:14px system-ui,sans-serif}
+button,.btn{padding:8px 12px;border:1px solid #2A8796;border-radius:4px;cursor:pointer}
+button:hover,.btn:hover{background:#2A879633}
+.btn:focus-within{outline:2px solid #F77127}
+.hot{background:#F77127;border-color:#F77127}
